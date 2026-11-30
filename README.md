@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/kushp6557-creator/Leetcode/tree/master/0021-merge-two-sorted-lists) |
+| [0050-powx-n](https://github.com/kushp6557-creator/Leetcode/tree/master/0050-powx-n) |
 | [0203-remove-linked-list-elements](https://github.com/kushp6557-creator/Leetcode/tree/master/0203-remove-linked-list-elements) |
 ## Array
 |  |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/kushp6557-creator/Leetcode/tree/master/0013-roman-to-integer) |
+| [0050-powx-n](https://github.com/kushp6557-creator/Leetcode/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/kushp6557-creator/Leetcode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/kushp6557-creator/Leetcode/tree/master/0070-climbing-stairs) |
 | [0263-ugly-number](https://github.com/kushp6557-creator/Leetcode/tree/master/0263-ugly-number) |
