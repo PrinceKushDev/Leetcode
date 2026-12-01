@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/kushp6557-creator/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0053-maximum-subarray](https://github.com/kushp6557-creator/Leetcode/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/kushp6557-creator/Leetcode/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/kushp6557-creator/Leetcode/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/kushp6557-creator/Leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/kushp6557-creator/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0128-longest-consecutive-sequence](https://github.com/kushp6557-creator/Leetcode/tree/master/0128-longest-consecutive-sequence) |
@@ -150,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/kushp6557-creator/Leetcode/tree/master/0078-subsets) |
 | [0461-hamming-distance](https://github.com/kushp6557-creator/Leetcode/tree/master/0461-hamming-distance) |
 ## Trie
 |  |
@@ -192,4 +194,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/kushp6557-creator/Leetcode/tree/master/0005-longest-palindromic-substring) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/kushp6557-creator/Leetcode/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
